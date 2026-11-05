@@ -1,0 +1,5 @@
+# video_delivery_bot.py
+python-telegram-bot[webhooks]>=22,<23
+# userbot.py
+telethon~=1.45
+tzdata

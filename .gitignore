@@ -1,0 +1,5 @@
+# Telethon sessiya fayllari akkauntga to'liq kirish beradi — hech qachon yuklamang
+*.session
+*.session-journal
+.env
+__pycache__/
