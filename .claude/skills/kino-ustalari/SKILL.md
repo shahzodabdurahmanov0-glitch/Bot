@@ -37,6 +37,17 @@ Barcha ustalar bir fikrda birlashadi: **texnika hikoyaga xizmat qiladi, hikoya e
 | VFX, AI-video | Muren, Letteri, Stan Winston (+ kadr va yorug'lik kengashi) |
 | Ovoz | Ben Burtt, Gary Rydstrom, Walter Murch |
 
+## Epik final qoidalari (g'oya va ssenariy uchun majburiy)
+
+Foydalanuvchi uchun o'lchov: "Boshqa Adil" finali (`goyalar/01-boshqa-adil.md`). Oldindan ma'lum bo'lgan "qahramon xatosini tan oldi va saboq oldi" degan final yetarli emas. Har bir g'oyada quyidagilar bo'lishi shart:
+
+1. **Hammasini ag'daradigan burilish.** Final butun voqeani boshqacha ko'rsatadi, tomoshabin "demak, boshidan beri..." deb qoladi.
+2. **Burilish oldindan ekiladi.** Javob 1-qismdan beri ko'z oldida turadi: replika, surat, odat. Ularni ro'yxat qilib ko'rsating.
+3. **Ramziy buyum qaytadi.** Boshida kiritilgan buyum finalda yangi ma'no bilan qaytadi.
+4. **Ikkinchi portlash.** Birinchi burilishdan keyin yana bitta, kattaroq ochilish bo'ladi (masalan, shaxsiy sir, keyin tizim darajasidagi sir).
+5. **Oxirgi kadrda yangi ilmoq.** Davom etish uchun eshik ochiladi.
+6. **Saboq va'z bilan aytilmaydi, burilish orqali his qilinadi.**
+
 ## AI-video promptlar uchun
 
 AI-generatorlar kino tilini tushunadi. Ustalar tamoyillarini promptga **aniq texnik so'zlar** bilan o'tkazing:
