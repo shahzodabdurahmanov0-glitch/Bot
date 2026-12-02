@@ -47,6 +47,8 @@ Foydalanuvchi uchun o'lchov: "Boshqa Adil" finali (`goyalar/01-boshqa-adil.md`).
 4. **Ikkinchi portlash.** Birinchi burilishdan keyin yana bitta, kattaroq ochilish bo'ladi (masalan, shaxsiy sir, keyin tizim darajasidagi sir).
 5. **Oxirgi kadrda yangi ilmoq.** Davom etish uchun eshik ochiladi.
 6. **Saboq va'z bilan aytilmaydi, burilish orqali his qilinadi.**
+7. **Qahramonni qiynash zanjiri.** Voqea "muammo → qahramonning yechimi → yechimning narxi, ya'ni yangi, kattaroq muammo" jadvali bilan quriladi (10–12 qadam). Yo'qotishlar kuchayib boradi: pul, tana, oila, sevgi, ozodlik, hayot.
+8. **Ochilish dastlabki 60–90 soniyada portlaydi.** Asosiy ma'lumot dialog bilan emas, buyum yoki tovush orqali beriladi (masalan, telefon ekranidagi ism va surat). Ochilish kadrma-kadr yoziladi.
 
 ## AI-video promptlar uchun
 
